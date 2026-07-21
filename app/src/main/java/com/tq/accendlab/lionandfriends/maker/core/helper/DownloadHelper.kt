@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.helper
+package com.tqascend.lionandfriends.maker.core.helper
 
 import android.content.ContentValues
 import android.content.Context
@@ -6,7 +6,7 @@ import android.media.MediaScannerConnection
 import android.os.Build
 import android.os.Environment
 import android.provider.MediaStore
-import com.tq.accendlab.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File

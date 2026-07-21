@@ -1,7 +1,7 @@
-package com.tq.accendlab.lionandfriends.maker.data.repository
+package com.tqascend.lionandfriends.maker.data.repository
 
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.api.CatalogueApi
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.CustomModel
+import com.tqascend.lionandfriends.maker.data.datalocal.api.CatalogueApi
+import com.tqascend.lionandfriends.maker.data.model.custom.CustomModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import retrofit2.Response

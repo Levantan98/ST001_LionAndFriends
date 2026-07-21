@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.data.model.custom
+package com.tqascend.lionandfriends.maker.data.model.custom
 
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize

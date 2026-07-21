@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.helper
+package com.tqascend.lionandfriends.maker.core.helper
 
 import android.content.Context
 import android.content.SharedPreferences

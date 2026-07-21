@@ -1,11 +1,11 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.random
+package com.tqascend.lionandfriends.maker.ui.main.random
 
 import android.graphics.Bitmap
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.manager.AppDataManager
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.CustomModel
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.SelectionIndex
+import com.tqascend.lionandfriends.maker.data.datalocal.manager.AppDataManager
+import com.tqascend.lionandfriends.maker.data.model.custom.CustomModel
+import com.tqascend.lionandfriends.maker.data.model.custom.SelectionIndex
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow

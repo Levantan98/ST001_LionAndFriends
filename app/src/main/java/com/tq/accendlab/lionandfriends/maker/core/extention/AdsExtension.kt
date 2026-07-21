@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.extention
+package com.tqascend.lionandfriends.maker.core.extention
 
 import android.app.Activity
 import android.os.Bundle
@@ -10,9 +10,9 @@ import com.leking.ads.callback.InterCallback
 import com.leking.ads.callback.RewardCallback
 import com.leking.ads.event.AdmobEvent
 import com.leking.ads.util.Admob
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.extention.InternetExtension.isInternetAvailable
-import com.tq.accendlab.lionandfriends.maker.core.extention.InternetExtension.isNetworkConnected
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.extention.InternetExtension.isInternetAvailable
+import com.tqascend.lionandfriends.maker.core.extention.InternetExtension.isNetworkConnected
 
 private const val GLOBAL_CLOSE_NATIVE_COUNT = "GLOBAL_CLOSE_NATIVE_COUNT"
 
@@ -39,7 +39,7 @@ fun Fragment.showInter(action: () -> Unit) {
     }
 
     // ✅ Ẩn dialog loading global trước khi mở ads
-    (activity as? com.tq.accendlab.lionandfriends.maker.LoadingController)?.hideGlobalLoading()
+    (activity as? com.tqascend.lionandfriends.maker.LoadingController)?.hideGlobalLoading()
 
     val closeCount = increaseNativeCloseCount()
     var called = false
@@ -57,7 +57,7 @@ fun Fragment.showInter(action: () -> Unit) {
                     androidx.lifecycle.Lifecycle.State.STARTED
                 )
             ) {
-                (activity as? com.tq.accendlab.lionandfriends.maker.LoadingController)?.hideGlobalLoading()
+                (activity as? com.tqascend.lionandfriends.maker.LoadingController)?.hideGlobalLoading()
                 action()
             }
         } ?: action()

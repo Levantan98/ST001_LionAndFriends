@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.createPony
+package com.tqascend.lionandfriends.maker.ui.main.createPony
 
 import android.graphics.drawable.Drawable
 import android.view.View
@@ -8,9 +8,9 @@ import com.bumptech.glide.load.engine.DiskCacheStrategy
 import com.bumptech.glide.load.engine.GlideException
 import com.bumptech.glide.request.RequestListener
 import com.bumptech.glide.request.target.Target
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseAdapter
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.CustomModel
-import com.tq.accendlab.lionandfriends.maker.databinding.ItemChooseBinding
+import com.tqascend.lionandfriends.maker.core.base.BaseAdapter
+import com.tqascend.lionandfriends.maker.data.model.custom.CustomModel
+import com.tqascend.lionandfriends.maker.databinding.ItemChooseBinding
 
 class ChoosePonyAdapter(
     private val onClick: (character: CustomModel, position: Int) -> Unit

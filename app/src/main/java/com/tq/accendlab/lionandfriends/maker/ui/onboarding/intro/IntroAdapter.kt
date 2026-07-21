@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.ui.onboarding.intro
+package com.tqascend.lionandfriends.maker.ui.onboarding.intro
 
 import android.R
 import android.content.Context
@@ -7,12 +7,12 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseAdapter
-import com.tq.accendlab.lionandfriends.maker.core.extention.loadImage
-import com.tq.accendlab.lionandfriends.maker.core.extention.select
-import com.tq.accendlab.lionandfriends.maker.core.extention.strings
-import com.tq.accendlab.lionandfriends.maker.data.model.intro.IntroModel
-import com.tq.accendlab.lionandfriends.maker.databinding.ItemIntroBinding
+import com.tqascend.lionandfriends.maker.core.base.BaseAdapter
+import com.tqascend.lionandfriends.maker.core.extention.loadImage
+import com.tqascend.lionandfriends.maker.core.extention.select
+import com.tqascend.lionandfriends.maker.core.extention.strings
+import com.tqascend.lionandfriends.maker.data.model.intro.IntroModel
+import com.tqascend.lionandfriends.maker.databinding.ItemIntroBinding
 import javax.inject.Inject
 //import kotlin.io.root
 

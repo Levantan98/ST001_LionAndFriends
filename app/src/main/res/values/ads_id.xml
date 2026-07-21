@@ -66,8 +66,6 @@
     <string name="rewarded_interstitial" translatable="false">ca-app-pub-8948726208778879/4136127063</string>
     <!-- Banner -->
     <string name="banner" translatable="false">ca-app-pub-8948726208778879/1757334178</string>
-    ```
-        <string name="native_all" translatable="false">ca-app-pub-8948726208778879/6570718717</string>
+    <string name="native_all" translatable="false">ca-app-pub-8948726208778879/6570718717</string>
 
 </resources>
-

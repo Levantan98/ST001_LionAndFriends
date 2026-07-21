@@ -1,7 +1,7 @@
-package com.tq.accendlab.lionandfriends.maker.data.datalocal.api
+package com.tqascend.lionandfriends.maker.data.datalocal.api
 
-import com.tq.accendlab.lionandfriends.maker.data.model.api.CharacterResponse
-import com.tq.accendlab.lionandfriends.maker.data.model.api.PartAPI
+import com.tqascend.lionandfriends.maker.data.model.api.CharacterResponse
+import com.tqascend.lionandfriends.maker.data.model.api.PartAPI
 import retrofit2.Response
 import retrofit2.http.GET
 

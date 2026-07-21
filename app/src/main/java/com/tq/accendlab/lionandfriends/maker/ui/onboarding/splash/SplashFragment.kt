@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.ui.onboarding.splash
+package com.tqascend.lionandfriends.maker.ui.onboarding.splash
 
 import android.animation.Animator
 import android.animation.AnimatorListenerAdapter
@@ -21,16 +21,16 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.leking.ads.callback.InterCallback
 import com.leking.ads.util.Admob
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.ViewModelActivity
-import com.tq.accendlab.lionandfriends.maker.core.base.BackPressHandler
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseFragment
-import com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
-import com.tq.accendlab.lionandfriends.maker.core.extention.dpToPx
-import com.tq.accendlab.lionandfriends.maker.core.extention.toIntro
-import com.tq.accendlab.lionandfriends.maker.core.extention.toLanguage
-import com.tq.accendlab.lionandfriends.maker.core.helper.SharedPreferencesManager.isLanuageScreen
-import com.tq.accendlab.lionandfriends.maker.databinding.FragmentSplashBinding
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.ViewModelActivity
+import com.tqascend.lionandfriends.maker.core.base.BackPressHandler
+import com.tqascend.lionandfriends.maker.core.base.BaseFragment
+import com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+import com.tqascend.lionandfriends.maker.core.extention.dpToPx
+import com.tqascend.lionandfriends.maker.core.extention.toIntro
+import com.tqascend.lionandfriends.maker.core.extention.toLanguage
+import com.tqascend.lionandfriends.maker.core.helper.SharedPreferencesManager.isLanuageScreen
+import com.tqascend.lionandfriends.maker.databinding.FragmentSplashBinding
 import com.tencent.mmkv.MMKV
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.Job

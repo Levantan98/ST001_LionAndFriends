@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.data.datalocal.api
+package com.tqascend.lionandfriends.maker.data.datalocal.api
 
 // com/example/basefragment/data/datalocal/api/ApiHelper.kt
 

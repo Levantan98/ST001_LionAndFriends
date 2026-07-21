@@ -1,7 +1,7 @@
-package com.tq.accendlab.lionandfriends.maker.core.extention
+package com.tqascend.lionandfriends.maker.core.extention
 
 // SelectionExtension.kt
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.SelectionIndex
+import com.tqascend.lionandfriends.maker.data.model.custom.SelectionIndex
 import com.google.gson.Gson
 import com.google.gson.reflect.TypeToken
 

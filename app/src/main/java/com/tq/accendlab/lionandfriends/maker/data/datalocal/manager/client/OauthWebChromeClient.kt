@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.data.datalocal.manager.client
+package com.tqascend.lionandfriends.maker.data.datalocal.manager.client
 
 import android.content.Context
 import android.os.Message

@@ -1,8 +1,8 @@
-package com.tq.accendlab.lionandfriends.maker.data.repository
+package com.tqascend.lionandfriends.maker.data.repository
 
 import android.graphics.Color
 import android.os.Message
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.BodyPartModel
+import com.tqascend.lionandfriends.maker.data.model.custom.BodyPartModel
 import com.google.gson.annotations.SerializedName
 
 data class CharacterListRespon(

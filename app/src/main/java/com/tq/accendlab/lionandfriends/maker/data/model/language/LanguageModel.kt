@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.data.model.language
+package com.tqascend.lionandfriends.maker.data.model.language
 
 data class LanguageModel(    val code: String,
                              val name: String,

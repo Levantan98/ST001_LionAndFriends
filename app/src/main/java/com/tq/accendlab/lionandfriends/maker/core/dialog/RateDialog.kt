@@ -1,5 +1,5 @@
 // RateDialog.kt (now extends DialogFragment)
-package com.tq.accendlab.lionandfriends.maker.core.dialog
+package com.tqascend.lionandfriends.maker.core.dialog
 
 import android.app.Activity
 import android.os.Bundle
@@ -8,9 +8,9 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.Toast
 import androidx.fragment.app.DialogFragment
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.extention.strings
-import com.tq.accendlab.lionandfriends.maker.databinding.DialogRateBinding
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.extention.strings
+import com.tqascend.lionandfriends.maker.databinding.DialogRateBinding
 
 class RateDialog(private val activity: Activity) : DialogFragment() {
 

@@ -1,10 +1,8 @@
-package com.tq.accendlab.lionandfriends.maker
+package com.tqascend.lionandfriends.maker
 
-import android.Manifest
 import android.app.Dialog
 import android.content.Context
 import android.content.res.Configuration
-import android.os.Build
 import android.os.Bundle
 import android.util.Log
 import android.view.Gravity
@@ -20,15 +18,14 @@ import com.bumptech.glide.Glide
 import com.bumptech.glide.load.engine.DiskCacheStrategy
 import com.bumptech.glide.request.target.Target.SIZE_ORIGINAL
 import com.google.firebase.messaging.FirebaseMessaging
-import com.tq.accendlab.lionandfriends.maker.core.base.BackPressHandler
-import com.tq.accendlab.lionandfriends.maker.core.extention.gone
-import com.tq.accendlab.lionandfriends.maker.core.extention.hideNavigation
-import com.tq.accendlab.lionandfriends.maker.core.extention.visible
-import com.tq.accendlab.lionandfriends.maker.core.helper.SharedPreferencesManager
-import com.tq.accendlab.lionandfriends.maker.databinding.DialogbaseBinding
+import com.tqascend.lionandfriends.maker.core.base.BackPressHandler
+import com.tqascend.lionandfriends.maker.core.extention.gone
+import com.tqascend.lionandfriends.maker.core.extention.hideNavigation
+import com.tqascend.lionandfriends.maker.core.extention.visible
+import com.tqascend.lionandfriends.maker.core.helper.SharedPreferencesManager
+import com.tqascend.lionandfriends.maker.databinding.DialogbaseBinding
 import dagger.hilt.android.AndroidEntryPoint
 import java.util.Locale
-import androidx.activity.result.contract.ActivityResultContracts
 import com.leking.ads.util.Admob
 
 
@@ -52,16 +49,8 @@ interface LoadingController {
 class MainActivity : AppCompatActivity() , LoadingController{
     private var globalLoadingDialog: Dialog? = null
     private var globalConfirmDialog: Dialog? = null
-    private val requestNotificationPermission =
-        registerForActivityResult(ActivityResultContracts.RequestPermission()) { isGranted ->
-            Log.d("FCM", "Notification permission: $isGranted")
-        }
 
     private fun setupFirebaseNotification() {
-//        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-//            requestNotificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
-//        }
-
         FirebaseMessaging.getInstance().subscribeToTopic("all_users")
             .addOnSuccessListener {
                 Log.d("FCM", "Subscribed to all_users")
@@ -250,6 +239,13 @@ class MainActivity : AppCompatActivity() , LoadingController{
     private val mainViewModel: ViewModelActivity by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        Log.d("PERF2", "onCreate START: ${System.currentTimeMillis()}")
+        super.onCreate(savedInstanceState)
+        Log.d("PERF2", "super.onCreate done: ${System.currentTimeMillis()}")
+
+        setContentView(R.layout.activity_main)
+        Log.d("PERF2", "setContentView done: ${System.currentTimeMillis()}")
+
         setupFirebaseNotification()
         Admob.getInstance().setTimeLimitShowAds(10000)
         Admob.getInstance().setTimeCountdownNativeCollab(10000)
@@ -260,12 +256,6 @@ class MainActivity : AppCompatActivity() , LoadingController{
         Admob.getInstance().loadInterAll(this, getString(R.string.inter_all))
         Admob.getInstance().initRewardAds(this, getString(R.string.rewarded))
         Admob.getInstance().initRewardAds(this, getString(R.string.rewarded_interstitial))
-        Log.d("PERF2", "onCreate START: ${System.currentTimeMillis()}")
-        super.onCreate(savedInstanceState)
-        Log.d("PERF2", "super.onCreate done: ${System.currentTimeMillis()}")
-
-        setContentView(R.layout.activity_main)
-        Log.d("PERF2", "setContentView done: ${System.currentTimeMillis()}")
 
         hideNavigation(true)        // ← sau setContentView, window đã sẵn sàng
         initSharedPreferences()

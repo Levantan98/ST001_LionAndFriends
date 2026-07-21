@@ -8,7 +8,7 @@
         <item name="android:windowSoftInputMode">adjustResize</item>
         <item name="android:windowBackground">@color/white</item>
         <item name="android:windowIsTranslucent">false</item>
-        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowDisablePreview">false</item>
     </style>
 
     <style name="single_marquee">

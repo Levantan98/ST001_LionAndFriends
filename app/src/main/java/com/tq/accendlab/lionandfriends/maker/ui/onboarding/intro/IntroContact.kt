@@ -1,8 +1,8 @@
-package com.tq.accendlab.lionandfriends.maker.ui.onboarding.intro
+package com.tqascend.lionandfriends.maker.ui.onboarding.intro
 
 import androidx.annotation.StringRes
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.data.model.intro.IntroModel
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.data.model.intro.IntroModel
 
 class IntroContact {
 }

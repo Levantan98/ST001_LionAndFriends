@@ -1,8 +1,8 @@
-package com.tq.accendlab.lionandfriends.maker.ui.onboarding.permission
+package com.tqascend.lionandfriends.maker.ui.onboarding.permission
 
 import androidx.lifecycle.ViewModel
-import com.tq.accendlab.lionandfriends.maker.core.helper.PermissionHelper
-import com.tq.accendlab.lionandfriends.maker.core.helper.SharedPreferencesManager
+import com.tqascend.lionandfriends.maker.core.helper.PermissionHelper
+import com.tqascend.lionandfriends.maker.core.helper.SharedPreferencesManager
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

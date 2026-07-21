@@ -1,8 +1,8 @@
-package com.tq.accendlab.lionandfriends.maker.core.extention
+package com.tqascend.lionandfriends.maker.core.extention
 
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.BodyPartModel
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.ColorModel
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.CustomModel
+import com.tqascend.lionandfriends.maker.data.model.custom.BodyPartModel
+import com.tqascend.lionandfriends.maker.data.model.custom.ColorModel
+import com.tqascend.lionandfriends.maker.data.model.custom.CustomModel
 import com.google.gson.Gson
 
 private val extensionGson = Gson()

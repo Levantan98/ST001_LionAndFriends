@@ -1,7 +1,7 @@
-package com.tq.accendlab.lionandfriends.maker.core.custom.listener.listenerdraw
+package com.tqascend.lionandfriends.maker.core.custom.listener.listenerdraw
 
 import android.view.MotionEvent
-import com.tq.accendlab.lionandfriends.maker.core.custom.DrawView
+import com.tqascend.lionandfriends.maker.core.custom.DrawView
 
 class DeleteEvent : DrawEvent {
     override fun onActionDown(tattooView: DrawView?, event: MotionEvent?) {}

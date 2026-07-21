@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.extention
+package com.tqascend.lionandfriends.maker.core.extention
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -16,8 +16,8 @@ import com.bumptech.glide.request.RequestListener
 import com.bumptech.glide.request.RequestOptions
 import com.bumptech.glide.request.target.Target
 import com.bumptech.glide.signature.ObjectKey
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.utils.DataLocal
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.utils.DataLocal
 import com.facebook.shimmer.ShimmerDrawable
 import java.io.File
 

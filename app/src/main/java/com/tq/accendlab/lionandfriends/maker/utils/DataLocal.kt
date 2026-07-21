@@ -1,12 +1,12 @@
-package com.tq.accendlab.lionandfriends.maker.utils
+package com.tqascend.lionandfriends.maker.utils
 
 import android.content.Context
 import androidx.core.content.ContextCompat
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.data.model.addcharacter.SelectedAddModel
-import com.tq.accendlab.lionandfriends.maker.data.model.color.SelectedModel
-import com.tq.accendlab.lionandfriends.maker.data.model.intro.IntroModel
-import com.tq.accendlab.lionandfriends.maker.data.model.language.LanguageModel
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.data.model.addcharacter.SelectedAddModel
+import com.tqascend.lionandfriends.maker.data.model.color.SelectedModel
+import com.tqascend.lionandfriends.maker.data.model.intro.IntroModel
+import com.tqascend.lionandfriends.maker.data.model.language.LanguageModel
 import com.facebook.shimmer.Shimmer
 
 object DataLocal {

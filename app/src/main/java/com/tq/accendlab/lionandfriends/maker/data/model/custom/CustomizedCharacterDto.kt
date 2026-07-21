@@ -1,5 +1,5 @@
 // data/model/custom/CustomizedCharacterDto.kt
-package com.tq.accendlab.lionandfriends.maker.data.model.custom
+package com.tqascend.lionandfriends.maker.data.model.custom
 
 /**
  * DTO nhẹ — chỉ lưu vào customized.json.

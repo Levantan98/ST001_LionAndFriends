@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.utils
+package com.tqascend.lionandfriends.maker.utils
 
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

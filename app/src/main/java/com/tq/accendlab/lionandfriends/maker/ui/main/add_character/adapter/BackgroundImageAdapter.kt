@@ -1,17 +1,17 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.add_character.adapter
+package com.tqascend.lionandfriends.maker.ui.main.add_character.adapter
 
 import androidx.core.content.ContextCompat
 import androidx.core.view.isVisible
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseAdapter
-import com.tq.accendlab.lionandfriends.maker.core.extention.gone
-import com.tq.accendlab.lionandfriends.maker.core.extention.loadFromAsset
-import com.tq.accendlab.lionandfriends.maker.core.extention.loadImage
-import com.tq.accendlab.lionandfriends.maker.core.extention.onClick
-import com.tq.accendlab.lionandfriends.maker.core.extention.select
-import com.tq.accendlab.lionandfriends.maker.core.extention.visible
-import com.tq.accendlab.lionandfriends.maker.data.model.addcharacter.SelectedAddModel
-import com.tq.accendlab.lionandfriends.maker.databinding.ItemBackgroundImageBinding
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.base.BaseAdapter
+import com.tqascend.lionandfriends.maker.core.extention.gone
+import com.tqascend.lionandfriends.maker.core.extention.loadFromAsset
+import com.tqascend.lionandfriends.maker.core.extention.loadImage
+import com.tqascend.lionandfriends.maker.core.extention.onClick
+import com.tqascend.lionandfriends.maker.core.extention.select
+import com.tqascend.lionandfriends.maker.core.extention.visible
+import com.tqascend.lionandfriends.maker.data.model.addcharacter.SelectedAddModel
+import com.tqascend.lionandfriends.maker.databinding.ItemBackgroundImageBinding
 
 
 class BackgroundImageAdapter : BaseAdapter<SelectedAddModel, ItemBackgroundImageBinding>(

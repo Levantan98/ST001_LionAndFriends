@@ -1,7 +1,7 @@
-package com.tq.accendlab.lionandfriends.maker.data.datalocal.api
+package com.tqascend.lionandfriends.maker.data.datalocal.api
 
 import android.util.Log
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.*
+import com.tqascend.lionandfriends.maker.data.model.custom.*
 import com.google.gson.annotations.SerializedName
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext

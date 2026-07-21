@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.base
+package com.tqascend.lionandfriends.maker.core.base
 
 
 import android.app.Dialog
@@ -23,16 +23,16 @@ import androidx.lifecycle.repeatOnLifecycle
 import androidx.navigation.NavController
 import androidx.navigation.fragment.findNavController
 import androidx.viewbinding.ViewBinding
-import com.tq.accendlab.lionandfriends.maker.LoadingController
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.ViewModelActivity
-import com.tq.accendlab.lionandfriends.maker.core.extention.InternetExtension.isInternetAvailable
-import com.tq.accendlab.lionandfriends.maker.core.extention.InternetExtension.isNetworkConnected
-import com.tq.accendlab.lionandfriends.maker.core.extention.gone
-import com.tq.accendlab.lionandfriends.maker.core.extention.hideNavigation
-import com.tq.accendlab.lionandfriends.maker.core.extention.visible
-import com.tq.accendlab.lionandfriends.maker.core.helper.SharedPreferencesManager
-import com.tq.accendlab.lionandfriends.maker.databinding.DialogbaseBinding
+import com.tqascend.lionandfriends.maker.LoadingController
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.ViewModelActivity
+import com.tqascend.lionandfriends.maker.core.extention.InternetExtension.isInternetAvailable
+import com.tqascend.lionandfriends.maker.core.extention.InternetExtension.isNetworkConnected
+import com.tqascend.lionandfriends.maker.core.extention.gone
+import com.tqascend.lionandfriends.maker.core.extention.hideNavigation
+import com.tqascend.lionandfriends.maker.core.extention.visible
+import com.tqascend.lionandfriends.maker.core.helper.SharedPreferencesManager
+import com.tqascend.lionandfriends.maker.databinding.DialogbaseBinding
 import com.google.android.material.snackbar.Snackbar
 import kotlinx.coroutines.flow.filter
 import kotlinx.coroutines.launch

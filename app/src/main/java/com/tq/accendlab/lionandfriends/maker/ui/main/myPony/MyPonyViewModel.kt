@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.myPony
+package com.tqascend.lionandfriends.maker.ui.main.myPony
 
 import android.content.Context
 import android.content.Intent
@@ -10,13 +10,13 @@ import android.util.Log
 import androidx.core.content.FileProvider
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.tq.accendlab.lionandfriends.maker.core.helper.DownloadHelper
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.manager.AppDataManager
-import com.tq.accendlab.lionandfriends.maker.data.model.mypony.MyAlbumModel
-import com.tq.accendlab.lionandfriends.maker.utils.share.telegram.TelegramSharing
-import com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp.IdGenerator
-import com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp.StickerBook
-import com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp.StickerPack
+import com.tqascend.lionandfriends.maker.core.helper.DownloadHelper
+import com.tqascend.lionandfriends.maker.data.datalocal.manager.AppDataManager
+import com.tqascend.lionandfriends.maker.data.model.mypony.MyAlbumModel
+import com.tqascend.lionandfriends.maker.utils.share.telegram.TelegramSharing
+import com.tqascend.lionandfriends.maker.utils.share.whatsapp.IdGenerator
+import com.tqascend.lionandfriends.maker.utils.share.whatsapp.StickerBook
+import com.tqascend.lionandfriends.maker.utils.share.whatsapp.StickerPack
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow

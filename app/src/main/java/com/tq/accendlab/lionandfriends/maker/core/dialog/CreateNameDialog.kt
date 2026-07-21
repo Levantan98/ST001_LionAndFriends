@@ -1,13 +1,13 @@
-package com.tq.accendlab.lionandfriends.maker.core.dialog
+package com.tqascend.lionandfriends.maker.core.dialog
 
 import android.app.Activity
 import android.content.Context
 import android.view.inputmethod.InputMethodManager
 import android.widget.Toast
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseDialog
-import com.tq.accendlab.lionandfriends.maker.core.extention.onClick
-import com.tq.accendlab.lionandfriends.maker.databinding.DialogCreateNameBinding
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.base.BaseDialog
+import com.tqascend.lionandfriends.maker.core.extention.onClick
+import com.tqascend.lionandfriends.maker.databinding.DialogCreateNameBinding
 import kotlin.apply
 import kotlin.text.isEmpty
 import kotlin.text.trim

@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp
+package com.tqascend.lionandfriends.maker.utils.share.whatsapp
 
 import android.content.Context
 

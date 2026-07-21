@@ -1,9 +1,9 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.show
+package com.tqascend.lionandfriends.maker.ui.main.show
 
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.BodyPartModel
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.ColorModel
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.CustomModel
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.SelectionIndex
+import com.tqascend.lionandfriends.maker.data.model.custom.BodyPartModel
+import com.tqascend.lionandfriends.maker.data.model.custom.ColorModel
+import com.tqascend.lionandfriends.maker.data.model.custom.CustomModel
+import com.tqascend.lionandfriends.maker.data.model.custom.SelectionIndex
 data class ShowState(
     val template        : CustomModel?         = null,
     val listData        : List<BodyPartModel>  = emptyList(),

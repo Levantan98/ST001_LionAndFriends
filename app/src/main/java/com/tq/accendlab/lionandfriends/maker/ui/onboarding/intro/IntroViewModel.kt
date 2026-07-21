@@ -1,10 +1,10 @@
-package com.tq.accendlab.lionandfriends.maker.ui.onboarding.intro
+package com.tqascend.lionandfriends.maker.ui.onboarding.intro
 
 import androidx.lifecycle.ViewModel
 import androidx.work.Data
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.helper.SharedPreferencesManager
-import com.tq.accendlab.lionandfriends.maker.utils.DataLocal
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.helper.SharedPreferencesManager
+import com.tqascend.lionandfriends.maker.utils.DataLocal
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow

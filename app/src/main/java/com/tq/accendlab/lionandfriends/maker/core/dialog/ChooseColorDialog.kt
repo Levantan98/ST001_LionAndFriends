@@ -1,11 +1,11 @@
-package com.tq.accendlab.lionandfriends.maker.core.dialog
+package com.tqascend.lionandfriends.maker.core.dialog
 
 import android.content.Context
 import android.graphics.Color
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseDialog
-import com.tq.accendlab.lionandfriends.maker.core.extention.onClick
-import com.tq.accendlab.lionandfriends.maker.databinding.DialogColorPickerBinding
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.base.BaseDialog
+import com.tqascend.lionandfriends.maker.core.extention.onClick
+import com.tqascend.lionandfriends.maker.databinding.DialogColorPickerBinding
 
 
 class ChooseColorDialog(context: Context) : BaseDialog<DialogColorPickerBinding>(context,maxWidth = true, maxHeight = false) {

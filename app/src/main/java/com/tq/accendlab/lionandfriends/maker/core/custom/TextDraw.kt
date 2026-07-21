@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.custom
+package com.tqascend.lionandfriends.maker.core.custom
 
 import android.content.Context
 import android.graphics.Canvas

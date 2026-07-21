@@ -2,35 +2,36 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.navigation.safe.args)
-    id("com.google.dagger.hilt.android")                // Hilt plugin
-    id("kotlin-kapt")
-    id ("com.google.gms.google-services")
-    id ("com.google.firebase.crashlytics")
-    id 'kotlin-parcelize'
+    alias(libs.plugins.hilt)
+    alias(libs.plugins.kotlin.kapt)
+    id("com.google.gms.google-services")
+    id("com.google.firebase.crashlytics")
+    id("kotlin-parcelize")
+}
+
+def formattedDate = new Date().format('MM.dd.yyyy')
+base {
+    archivesName = "LionAndFriends_Animal_Maker_v1.0.1_${formattedDate}"
 }
 
 android {
-    namespace 'com.tq.accendlab.lionandfriends.maker'
-    compileSdk {
-        version = release(36)
-    }
+    namespace = 'com.tqascend.lionandfriends.maker'
+    compileSdk = 36
 
     defaultConfig {
-        applicationId "com.tq.accendlab.lionandfriends.maker"
-        minSdk 24
-        targetSdk 36
-        versionCode 1
-        versionName "1.0.0"
+        applicationId = "com.tqascend.lionandfriends.maker"
+        minSdk = 24
+        targetSdk = 36
+        versionCode = 7
+        versionName = "1.0.1"
 
-        testInstrumentationRunner= "androidx.test.runner.AndroidJUnitRunner"
-        def formattedDate = new Date().format('MM.dd.yyyy')
-        archivesBaseName = "LionAndFriends_Animal_Maker_v${versionName}_${formattedDate}"
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
     buildTypes {
         release {
-            minifyEnabled true
-            shrinkResources true
+            minifyEnabled = true
+            shrinkResources = true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             signingConfig signingConfigs.debug
             firebaseCrashlytics {
@@ -40,8 +41,8 @@ android {
     }
 
     buildFeatures {
-        viewBinding true
-        dataBinding true
+        viewBinding = true
+        dataBinding = true
     }
     bundle {
         language {

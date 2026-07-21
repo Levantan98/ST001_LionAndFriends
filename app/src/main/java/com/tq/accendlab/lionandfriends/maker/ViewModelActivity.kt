@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker
+package com.tqascend.lionandfriends.maker
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -7,10 +7,10 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.bumptech.glide.Glide
 import com.bumptech.glide.load.engine.DiskCacheStrategy
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.manager.AppDataManager
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.CustomModel
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.SelectionIndex
-import com.tq.accendlab.lionandfriends.maker.data.usecase.GetCatalogueUseCase
+import com.tqascend.lionandfriends.maker.data.datalocal.manager.AppDataManager
+import com.tqascend.lionandfriends.maker.data.model.custom.CustomModel
+import com.tqascend.lionandfriends.maker.data.model.custom.SelectionIndex
+import com.tqascend.lionandfriends.maker.data.usecase.GetCatalogueUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers

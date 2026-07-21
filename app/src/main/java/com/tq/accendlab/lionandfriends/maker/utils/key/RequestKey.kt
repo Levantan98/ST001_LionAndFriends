@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.utils.key
+package com.tqascend.lionandfriends.maker.utils.key
 
 object RequestKey {
     const val STORAGE_PERMISSION_CODE = 100

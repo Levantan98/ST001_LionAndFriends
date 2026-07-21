@@ -1,5 +1,5 @@
 
-package com.tq.accendlab.lionandfriends.maker.ui.main.createPony
+package com.tqascend.lionandfriends.maker.ui.main.createPony
 
 import android.os.Bundle
 import android.util.Log
@@ -13,21 +13,21 @@ import androidx.lifecycle.repeatOnLifecycle
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.GridLayoutManager
 import com.leking.ads.util.Admob
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.ViewModelActivity
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseFragment
-import com.tq.accendlab.lionandfriends.maker.core.extention.InternetExtension.isInternetAvailable
-import com.tq.accendlab.lionandfriends.maker.core.extention.InternetExtension.isNetworkConnected
-import com.tq.accendlab.lionandfriends.maker.core.extention.logEvent
-import com.tq.accendlab.lionandfriends.maker.core.extention.safeNavigate
-import com.tq.accendlab.lionandfriends.maker.core.extention.setImageActionBar
-import com.tq.accendlab.lionandfriends.maker.core.extention.setTextActionBar
-import com.tq.accendlab.lionandfriends.maker.core.extention.showReward
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.CustomModel
-import com.tq.accendlab.lionandfriends.maker.databinding.FragmentChoosePonyBinding
-import com.tq.accendlab.lionandfriends.maker.ui.main.customize.CustomizeFragment.Companion.ARG_TEMPLATE_ID
-import com.tq.accendlab.lionandfriends.maker.ui.main.customize.CustomizeFragment.Companion.ARG_TEMPLATE_INDEX
-import com.tq.accendlab.lionandfriends.maker.utils.BlockableFrameLayout
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.ViewModelActivity
+import com.tqascend.lionandfriends.maker.core.base.BaseFragment
+import com.tqascend.lionandfriends.maker.core.extention.InternetExtension.isInternetAvailable
+import com.tqascend.lionandfriends.maker.core.extention.InternetExtension.isNetworkConnected
+import com.tqascend.lionandfriends.maker.core.extention.logEvent
+import com.tqascend.lionandfriends.maker.core.extention.safeNavigate
+import com.tqascend.lionandfriends.maker.core.extention.setImageActionBar
+import com.tqascend.lionandfriends.maker.core.extention.setTextActionBar
+import com.tqascend.lionandfriends.maker.core.extention.showReward
+import com.tqascend.lionandfriends.maker.data.model.custom.CustomModel
+import com.tqascend.lionandfriends.maker.databinding.FragmentChoosePonyBinding
+import com.tqascend.lionandfriends.maker.ui.main.customize.CustomizeFragment.Companion.ARG_TEMPLATE_ID
+import com.tqascend.lionandfriends.maker.ui.main.customize.CustomizeFragment.Companion.ARG_TEMPLATE_INDEX
+import com.tqascend.lionandfriends.maker.utils.BlockableFrameLayout
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch

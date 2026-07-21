@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.utils.firebase
+package com.tqascend.lionandfriends.maker.utils.firebase
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -8,8 +8,8 @@ import android.os.Build
 import androidx.core.app.NotificationCompat
 import com.google.firebase.messaging.FirebaseMessagingService
 import com.google.firebase.messaging.RemoteMessage
-import com.tq.accendlab.lionandfriends.maker.MainActivity
-import com.tq.accendlab.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.MainActivity
+import com.tqascend.lionandfriends.maker.R
 
 class MyFirebaseMessagingService : FirebaseMessagingService() {
 

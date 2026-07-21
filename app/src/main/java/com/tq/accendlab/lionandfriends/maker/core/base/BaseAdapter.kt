@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.base
+package com.tqascend.lionandfriends.maker.core.base
 
 import android.annotation.SuppressLint
 import android.view.LayoutInflater

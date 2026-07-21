@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.createPony
+package com.tqascend.lionandfriends.maker.ui.main.createPony
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
@@ -16,13 +16,13 @@ import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
 import com.bumptech.glide.load.engine.DiskCacheStrategy
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.ViewModelActivity
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseFragment
-import com.tq.accendlab.lionandfriends.maker.core.extention.setImageActionBar
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.CustomModel
-import com.tq.accendlab.lionandfriends.maker.databinding.FragmentChoosePonyBinding
-import com.tq.accendlab.lionandfriends.maker.databinding.ItemChooseBinding
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.ViewModelActivity
+import com.tqascend.lionandfriends.maker.core.base.BaseFragment
+import com.tqascend.lionandfriends.maker.core.extention.setImageActionBar
+import com.tqascend.lionandfriends.maker.data.model.custom.CustomModel
+import com.tqascend.lionandfriends.maker.databinding.FragmentChoosePonyBinding
+import com.tqascend.lionandfriends.maker.databinding.ItemChooseBinding
 import dagger.hilt.android.AndroidEntryPoint
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.launch

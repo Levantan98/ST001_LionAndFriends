@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.webview
+package com.tqascend.lionandfriends.maker.ui.main.webview
 
 import android.annotation.SuppressLint
 import android.os.Bundle
@@ -17,18 +17,18 @@ import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
 import androidx.webkit.WebViewAssetLoader
 import com.leking.ads.util.Admob
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.ViewModelActivity
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseFragment
-import com.tq.accendlab.lionandfriends.maker.core.extention.gone
-import com.tq.accendlab.lionandfriends.maker.core.extention.onClick
-import com.tq.accendlab.lionandfriends.maker.core.extention.popBack
-import com.tq.accendlab.lionandfriends.maker.core.extention.visible
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.manager.client.ConnectWebViewClient
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.manager.client.OauthWebChromeClient
-import com.tq.accendlab.lionandfriends.maker.databinding.FragmentWebViewBinding
-import com.tq.accendlab.lionandfriends.maker.ui.main.createPony.ChoosePonyAdapter
-import com.tq.accendlab.lionandfriends.maker.utils.BlockableFrameLayout
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.ViewModelActivity
+import com.tqascend.lionandfriends.maker.core.base.BaseFragment
+import com.tqascend.lionandfriends.maker.core.extention.gone
+import com.tqascend.lionandfriends.maker.core.extention.onClick
+import com.tqascend.lionandfriends.maker.core.extention.popBack
+import com.tqascend.lionandfriends.maker.core.extention.visible
+import com.tqascend.lionandfriends.maker.data.datalocal.manager.client.ConnectWebViewClient
+import com.tqascend.lionandfriends.maker.data.datalocal.manager.client.OauthWebChromeClient
+import com.tqascend.lionandfriends.maker.databinding.FragmentWebViewBinding
+import com.tqascend.lionandfriends.maker.ui.main.createPony.ChoosePonyAdapter
+import com.tqascend.lionandfriends.maker.utils.BlockableFrameLayout
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch

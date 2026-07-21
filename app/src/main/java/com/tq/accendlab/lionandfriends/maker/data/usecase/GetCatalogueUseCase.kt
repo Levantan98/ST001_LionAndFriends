@@ -1,14 +1,14 @@
-package com.tq.accendlab.lionandfriends.maker.data.usecase
+package com.tqascend.lionandfriends.maker.data.usecase
 
 import android.content.Context
 import android.util.Log
 import com.bumptech.glide.Glide
 import com.bumptech.glide.Priority
 import com.bumptech.glide.load.engine.DiskCacheStrategy
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.api.ApiResult
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.api.RemoteDataSource
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.manager.AppDataManager
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.CustomModel
+import com.tqascend.lionandfriends.maker.data.datalocal.api.ApiResult
+import com.tqascend.lionandfriends.maker.data.datalocal.api.RemoteDataSource
+import com.tqascend.lionandfriends.maker.data.datalocal.manager.AppDataManager
+import com.tqascend.lionandfriends.maker.data.model.custom.CustomModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers

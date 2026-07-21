@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.successcosplay
+package com.tqascend.lionandfriends.maker.ui.main.successcosplay
 
 import androidx.lifecycle.ViewModel
 import dagger.hilt.android.lifecycle.HiltViewModel

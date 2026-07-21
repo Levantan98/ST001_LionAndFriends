@@ -1,12 +1,12 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.customize
+package com.tqascend.lionandfriends.maker.ui.main.customize
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.manager.AppDataManager
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.BodyPartModel
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.ColorModel
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.CustomModel
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.SelectionIndex
+import com.tqascend.lionandfriends.maker.data.datalocal.manager.AppDataManager
+import com.tqascend.lionandfriends.maker.data.model.custom.BodyPartModel
+import com.tqascend.lionandfriends.maker.data.model.custom.ColorModel
+import com.tqascend.lionandfriends.maker.data.model.custom.CustomModel
+import com.tqascend.lionandfriends.maker.data.model.custom.SelectionIndex
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

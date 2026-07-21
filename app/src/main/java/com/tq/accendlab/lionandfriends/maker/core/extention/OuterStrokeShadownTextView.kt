@@ -1,11 +1,11 @@
-package com.tq.accendlab.lionandfriends.maker.core.extention
+package com.tqascend.lionandfriends.maker.core.extention
 
 import android.content.Context
 import android.graphics.*
 import android.graphics.Paint.Join
 import android.util.AttributeSet
 import androidx.appcompat.widget.AppCompatTextView
-import com.tq.accendlab.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.R
 import ir.kotlin.kavehcolorpicker.dp
 
 class OuterStrokeShadownTextView : AppCompatTextView {

@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.utils
+package com.tqascend.lionandfriends.maker.utils
 
 const val BASE_URL = "https://lvtglobal.site/"
 const val BASE_CONNECT = "public/app/ST183_PrincessAvatarMaker/"

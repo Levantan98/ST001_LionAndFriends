@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.view
+package com.tqascend.lionandfriends.maker.ui.main.view
 
 import android.content.ContentValues
 import android.content.Context
@@ -8,8 +8,8 @@ import android.os.Environment
 import android.provider.MediaStore
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.tq.accendlab.lionandfriends.maker.core.helper.DownloadHelper
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.manager.AppDataManager
+import com.tqascend.lionandfriends.maker.core.helper.DownloadHelper
+import com.tqascend.lionandfriends.maker.data.datalocal.manager.AppDataManager
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch

@@ -1,13 +1,13 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.myPony.adapter
+package com.tqascend.lionandfriends.maker.ui.main.myPony.adapter
 
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseAdapter
-import com.tq.accendlab.lionandfriends.maker.core.extention.gone
-import com.tq.accendlab.lionandfriends.maker.core.extention.loadImage
-import com.tq.accendlab.lionandfriends.maker.core.extention.onClick
-import com.tq.accendlab.lionandfriends.maker.core.extention.visible
-import com.tq.accendlab.lionandfriends.maker.data.model.mypony.MyAlbumModel
-import com.tq.accendlab.lionandfriends.maker.databinding.ItemMyDesignBinding
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.base.BaseAdapter
+import com.tqascend.lionandfriends.maker.core.extention.gone
+import com.tqascend.lionandfriends.maker.core.extention.loadImage
+import com.tqascend.lionandfriends.maker.core.extention.onClick
+import com.tqascend.lionandfriends.maker.core.extention.visible
+import com.tqascend.lionandfriends.maker.data.model.mypony.MyAlbumModel
+import com.tqascend.lionandfriends.maker.databinding.ItemMyDesignBinding
 
 class MyDesignAdapter() : BaseAdapter<MyAlbumModel, ItemMyDesignBinding>(ItemMyDesignBinding::inflate) {
     var onItemClick: ((String) -> Unit) = {}

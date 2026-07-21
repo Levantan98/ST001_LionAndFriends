@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp
+package com.tqascend.lionandfriends.maker.utils.share.whatsapp
 
 import android.app.Activity
 import android.app.AlertDialog
@@ -10,8 +10,8 @@ import android.view.ViewGroup
 import androidx.core.content.FileProvider
 import androidx.lifecycle.ViewModel
 import androidx.viewbinding.ViewBinding
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseFragment
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.base.BaseFragment
 import java.io.File
 
 abstract class WhatsappSharingFragment<VB : ViewBinding, VM : ViewModel>(

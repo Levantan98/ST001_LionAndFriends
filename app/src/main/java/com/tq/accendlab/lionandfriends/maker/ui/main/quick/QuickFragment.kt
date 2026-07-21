@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.quick
+package com.tqascend.lionandfriends.maker.ui.main.quick
 
 import android.os.Bundle
 import android.view.LayoutInflater
@@ -11,14 +11,14 @@ import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.leking.ads.util.Admob
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseFragment
-import com.tq.accendlab.lionandfriends.maker.core.extention.onClick
-import com.tq.accendlab.lionandfriends.maker.core.extention.setImageActionBar
-import com.tq.accendlab.lionandfriends.maker.core.extention.showInter
-import com.tq.accendlab.lionandfriends.maker.databinding.FragmentQuickBinding
-import com.tq.accendlab.lionandfriends.maker.ui.main.customize.CustomizeFragment
-import com.tq.accendlab.lionandfriends.maker.utils.BlockableFrameLayout
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.base.BaseFragment
+import com.tqascend.lionandfriends.maker.core.extention.onClick
+import com.tqascend.lionandfriends.maker.core.extention.setImageActionBar
+import com.tqascend.lionandfriends.maker.core.extention.showInter
+import com.tqascend.lionandfriends.maker.databinding.FragmentQuickBinding
+import com.tqascend.lionandfriends.maker.ui.main.customize.CustomizeFragment
+import com.tqascend.lionandfriends.maker.utils.BlockableFrameLayout
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.launch
 

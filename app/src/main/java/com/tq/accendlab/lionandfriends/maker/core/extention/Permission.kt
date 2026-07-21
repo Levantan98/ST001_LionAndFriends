@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.extention
+package com.tqascend.lionandfriends.maker.core.extention
 
 import android.app.Activity
 import android.app.AlertDialog
@@ -10,11 +10,11 @@ import android.provider.Settings
 import android.widget.Button
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.helper.LanguageHelper.setLocale
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.helper.LanguageHelper.setLocale
 import androidx.core.net.toUri
 import androidx.fragment.app.Fragment
-import com.tq.accendlab.lionandfriends.maker.utils.key.RequestKey
+import com.tqascend.lionandfriends.maker.utils.key.RequestKey
 
 
 fun Context.checkPermissions(listPermission: Array<String>): Boolean {

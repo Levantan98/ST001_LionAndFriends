@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.base
+package com.tqascend.lionandfriends.maker.core.base
 
 import android.app.Dialog
 import android.content.Context
@@ -8,7 +8,7 @@ import android.view.*
 import androidx.databinding.DataBindingUtil
 import androidx.viewbinding.ViewBinding
 import androidx.core.graphics.drawable.toDrawable
-import com.tq.accendlab.lionandfriends.maker.core.helper.LanguageHelper
+import com.tqascend.lionandfriends.maker.core.helper.LanguageHelper
 import kotlin.apply
 
 abstract class BaseDialog<VB : ViewBinding>(

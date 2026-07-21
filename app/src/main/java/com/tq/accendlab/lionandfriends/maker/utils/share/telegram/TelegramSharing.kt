@@ -1,11 +1,11 @@
-package com.tq.accendlab.lionandfriends.maker.utils.share.telegram
+package com.tqascend.lionandfriends.maker.utils.share.telegram
 
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.widget.Toast
-import com.tq.accendlab.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.R
 
 object TelegramSharing {
 

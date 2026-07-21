@@ -1,13 +1,13 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.add_character.adapter
+package com.tqascend.lionandfriends.maker.ui.main.add_character.adapter
 
 import android.annotation.SuppressLint
 import android.content.Context
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseAdapter
-import com.tq.accendlab.lionandfriends.maker.core.extention.onClick
-import com.tq.accendlab.lionandfriends.maker.core.extention.setFont
-import com.tq.accendlab.lionandfriends.maker.data.model.addcharacter.SelectedAddModel
-import com.tq.accendlab.lionandfriends.maker.databinding.ItemFontBinding
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.base.BaseAdapter
+import com.tqascend.lionandfriends.maker.core.extention.onClick
+import com.tqascend.lionandfriends.maker.core.extention.setFont
+import com.tqascend.lionandfriends.maker.data.model.addcharacter.SelectedAddModel
+import com.tqascend.lionandfriends.maker.databinding.ItemFontBinding
 import kotlin.collections.addAll
 import kotlin.text.clear
 

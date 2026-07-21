@@ -1,7 +1,7 @@
-package com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp;
+package com.tqascend.lionandfriends.maker.utils.share.whatsapp;
 
 
-import static com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp.WhitelistCheck.CONTENT_PROVIDER_AUTHORITY;
+import static com.tqascend.lionandfriends.maker.utils.share.whatsapp.WhitelistCheck.CONTENT_PROVIDER_AUTHORITY;
 
 import android.content.ContentProvider;
 import android.content.ContentValues;

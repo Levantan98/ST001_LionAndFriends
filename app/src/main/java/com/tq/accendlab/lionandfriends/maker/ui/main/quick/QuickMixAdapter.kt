@@ -1,14 +1,14 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.quick
+package com.tqascend.lionandfriends.maker.ui.main.quick
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
-import com.tq.accendlab.lionandfriends.maker.core.extention.gone
-import com.tq.accendlab.lionandfriends.maker.core.extention.visible
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.QuickMixItem
-import com.tq.accendlab.lionandfriends.maker.databinding.ItemQuickMixBinding
+import com.tqascend.lionandfriends.maker.core.extention.gone
+import com.tqascend.lionandfriends.maker.core.extention.visible
+import com.tqascend.lionandfriends.maker.data.model.custom.QuickMixItem
+import com.tqascend.lionandfriends.maker.databinding.ItemQuickMixBinding
 
 class QuickMixAdapter(
     private val viewModel: QuickViewModel

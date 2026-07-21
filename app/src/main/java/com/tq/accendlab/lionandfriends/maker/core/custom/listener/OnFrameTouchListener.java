@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.custom.listener;
+package com.tqascend.lionandfriends.maker.core.custom.listener;
 
 import android.view.MotionEvent;
 

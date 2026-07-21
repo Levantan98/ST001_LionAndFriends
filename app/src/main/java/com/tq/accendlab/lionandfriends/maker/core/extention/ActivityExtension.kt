@@ -1,12 +1,12 @@
-package com.tq.accendlab.lionandfriends.maker.core.extention
+package com.tqascend.lionandfriends.maker.core.extention
 // Extension functions (updated for AndroidX Fragment)
 import androidx.fragment.app.Fragment
 import android.content.Intent
 import android.net.Uri
 import androidx.core.app.ShareCompat
-import com.tq.accendlab.lionandfriends.maker.core.helper.RateHelper
-import com.tq.accendlab.lionandfriends.maker.core.helper.SharedPreferencesManager
-import com.tq.accendlab.lionandfriends.maker.utils.state.RateState
+import com.tqascend.lionandfriends.maker.core.helper.RateHelper
+import com.tqascend.lionandfriends.maker.core.helper.SharedPreferencesManager
+import com.tqascend.lionandfriends.maker.utils.state.RateState
 
 fun Fragment.shareApp() {
     ShareCompat.IntentBuilder(requireContext())

@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.utils.key
+package com.tqascend.lionandfriends.maker.utils.key
 
 object ValueKey {
     const val BACKGROUND_NAVIGATION = 0

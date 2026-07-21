@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.extention
+package com.tqascend.lionandfriends.maker.core.extention
 
 import android.annotation.SuppressLint
 import android.app.Activity

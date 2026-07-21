@@ -1,11 +1,11 @@
-package com.tq.accendlab.lionandfriends.maker.ui.language
+package com.tqascend.lionandfriends.maker.ui.language
 
 import android.content.SharedPreferences
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.tq.accendlab.lionandfriends.maker.data.model.language.LanguageModel
-import com.tq.accendlab.lionandfriends.maker.utils.DataLocal
+import com.tqascend.lionandfriends.maker.data.model.language.LanguageModel
+import com.tqascend.lionandfriends.maker.utils.DataLocal
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

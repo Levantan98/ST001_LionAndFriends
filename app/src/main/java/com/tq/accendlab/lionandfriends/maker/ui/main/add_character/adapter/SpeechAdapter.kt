@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.add_character.adapter
+package com.tqascend.lionandfriends.maker.ui.main.add_character.adapter
 
 class SpeechAdapter {
 }

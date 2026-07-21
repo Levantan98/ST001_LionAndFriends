@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.custom.listener.listenerdraw
+package com.tqascend.lionandfriends.maker.core.custom.listener.listenerdraw
 
 import android.content.Context
 import android.graphics.Canvas
@@ -7,10 +7,10 @@ import android.graphics.drawable.Drawable
 import android.view.MotionEvent
 import androidx.annotation.IntDef
 import androidx.core.content.ContextCompat
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.custom.DrawKey
-import com.tq.accendlab.lionandfriends.maker.core.custom.DrawView
-import com.tq.accendlab.lionandfriends.maker.core.custom.DrawableDraw
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.custom.DrawKey
+import com.tqascend.lionandfriends.maker.core.custom.DrawView
+import com.tqascend.lionandfriends.maker.core.custom.DrawableDraw
 
 class BitmapDrawIcon(drawable: Drawable?, @Gravity gravity: Int) : DrawableDraw(drawable!!, "nbhieu"),
     DrawEvent {

@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.customize
+package com.tqascend.lionandfriends.maker.ui.main.customize
 
 import android.content.res.ColorStateList
 import android.graphics.Color
@@ -12,21 +12,21 @@ import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
 import com.bumptech.glide.load.engine.DiskCacheStrategy
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseAdapter
-import com.tq.accendlab.lionandfriends.maker.core.extention.visible
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.BodyPartModel
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.ColorModel
-import com.tq.accendlab.lionandfriends.maker.databinding.ItemColorBinding
-import com.tq.accendlab.lionandfriends.maker.databinding.ItemLayerBinding
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.base.BaseAdapter
+import com.tqascend.lionandfriends.maker.core.extention.visible
+import com.tqascend.lionandfriends.maker.data.model.custom.BodyPartModel
+import com.tqascend.lionandfriends.maker.data.model.custom.ColorModel
+import com.tqascend.lionandfriends.maker.databinding.ItemColorBinding
+import com.tqascend.lionandfriends.maker.databinding.ItemLayerBinding
 import com.bumptech.glide.load.engine.GlideException
 import com.bumptech.glide.request.RequestListener
 import com.bumptech.glide.request.target.Target
 import android.graphics.drawable.Drawable
 import com.bumptech.glide.load.DataSource
-import com.tq.accendlab.lionandfriends.maker.core.extention.gone
-import com.tq.accendlab.lionandfriends.maker.core.extention.invisible
-import com.tq.accendlab.lionandfriends.maker.databinding.ItemBottomCustomBinding
+import com.tqascend.lionandfriends.maker.core.extention.gone
+import com.tqascend.lionandfriends.maker.core.extention.invisible
+import com.tqascend.lionandfriends.maker.databinding.ItemBottomCustomBinding
 import kotlin.text.clear
 
 class NavAdapter :

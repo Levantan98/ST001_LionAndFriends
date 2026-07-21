@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.data.model.quick
+package com.tqascend.lionandfriends.maker.data.model.quick
 
 data class QuickRandomProgress(        val current: Int,
                                        val total: Int,

@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.custom.listener.listenerdraw
+package com.tqascend.lionandfriends.maker.core.custom.listener.listenerdraw
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -9,7 +9,7 @@ import android.media.MediaFormat
 import android.media.MediaMuxer
 import android.util.Log
 import android.view.Surface
-import com.tq.accendlab.lionandfriends.maker.core.custom.DrawView
+import com.tqascend.lionandfriends.maker.core.custom.DrawView
 import java.io.IOException
 
 class VideoEncoder(

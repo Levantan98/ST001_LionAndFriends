@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.custom
+package com.tqascend.lionandfriends.maker.core.custom
 
 import android.graphics.Canvas
 import android.graphics.Matrix
@@ -7,7 +7,7 @@ import android.graphics.RectF
 import android.graphics.drawable.Drawable
 import androidx.annotation.IntDef
 import androidx.annotation.IntRange
-import com.tq.accendlab.lionandfriends.maker.core.extention.toRect
+import com.tqascend.lionandfriends.maker.core.extention.toRect
 import kotlin.math.atan2
 import kotlin.math.pow
 import kotlin.math.sqrt

@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.data.model.api
+package com.tqascend.lionandfriends.maker.data.model.api
 
 data class PartAPI(  val colorArray: String,
                        val parts: String,

@@ -1,10 +1,10 @@
-package com.tq.accendlab.lionandfriends.maker.core.extention
+package com.tqascend.lionandfriends.maker.core.extention
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import androidx.navigation.NavController
 import androidx.navigation.fragment.findNavController
-import com.tq.accendlab.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.R
 
 // ── Base navigate helpers ─────────────────────────────────────────────────────
 

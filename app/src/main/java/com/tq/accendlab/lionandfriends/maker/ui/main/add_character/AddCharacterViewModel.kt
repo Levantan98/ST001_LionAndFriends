@@ -1,13 +1,13 @@
-package com.tq.accendlab.lionandfriends.maker.ui.main.add_character
+package com.tqascend.lionandfriends.maker.ui.main.add_character
 
 import android.content.Context
 import android.graphics.Bitmap
 import androidx.core.graphics.drawable.toDrawable
 import androidx.lifecycle.ViewModel
-import com.tq.accendlab.lionandfriends.maker.core.custom.Draw
-import com.tq.accendlab.lionandfriends.maker.core.custom.DrawableDraw
-import com.tq.accendlab.lionandfriends.maker.data.model.addcharacter.SelectedAddModel
-import com.tq.accendlab.lionandfriends.maker.utils.DataLocal
+import com.tqascend.lionandfriends.maker.core.custom.Draw
+import com.tqascend.lionandfriends.maker.core.custom.DrawableDraw
+import com.tqascend.lionandfriends.maker.data.model.addcharacter.SelectedAddModel
+import com.tqascend.lionandfriends.maker.utils.DataLocal
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers

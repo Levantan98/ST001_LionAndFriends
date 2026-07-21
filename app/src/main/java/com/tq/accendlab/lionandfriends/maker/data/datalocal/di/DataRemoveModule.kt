@@ -1,7 +1,7 @@
-package com.tq.accendlab.lionandfriends.maker.data.datalocal.di
+package com.tqascend.lionandfriends.maker.data.datalocal.di
 
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.api.ApiConfig
-import com.tq.accendlab.lionandfriends.maker.data.datalocal.api.AvatarApiService
+import com.tqascend.lionandfriends.maker.data.datalocal.api.ApiConfig
+import com.tqascend.lionandfriends.maker.data.datalocal.api.AvatarApiService
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.extention
+package com.tqascend.lionandfriends.maker.core.extention
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -8,7 +8,7 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.annotation.FontRes
 import androidx.core.content.res.ResourcesCompat
-import com.tq.accendlab.lionandfriends.maker.utils.DataLocal.KEY_LAST_CLICK_TIME
+import com.tqascend.lionandfriends.maker.utils.DataLocal.KEY_LAST_CLICK_TIME
 import java.io.File
 import java.io.FileOutputStream
 import java.text.SimpleDateFormat

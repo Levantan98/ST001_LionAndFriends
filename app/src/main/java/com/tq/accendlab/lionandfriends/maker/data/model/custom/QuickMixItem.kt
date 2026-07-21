@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.data.model.custom
+package com.tqascend.lionandfriends.maker.data.model.custom
 
 data class QuickMixItem(
     val templateIndex: Int,

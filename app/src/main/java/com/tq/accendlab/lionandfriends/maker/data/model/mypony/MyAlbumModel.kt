@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.data.model.mypony
+package com.tqascend.lionandfriends.maker.data.model.mypony
 
 data class MyAlbumModel(
     val path: String,

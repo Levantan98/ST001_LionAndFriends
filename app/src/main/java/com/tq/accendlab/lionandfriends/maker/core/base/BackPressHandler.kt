@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.base
+package com.tqascend.lionandfriends.maker.core.base
 
 interface BackPressHandler {
     fun onBackPressed(): Boolean

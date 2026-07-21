@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.dialog
+package com.tqascend.lionandfriends.maker.core.dialog
 
 import android.app.Activity
 import android.content.Context
@@ -12,13 +12,13 @@ import kotlin.apply
 import kotlin.text.trim
 import kotlin.toString
 import androidx.core.view.isVisible
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseDialog
-import com.tq.accendlab.lionandfriends.maker.core.extention.invisible
-import com.tq.accendlab.lionandfriends.maker.core.extention.loadImage
-import com.tq.accendlab.lionandfriends.maker.core.extention.onClick
-import com.tq.accendlab.lionandfriends.maker.core.helper.BitmapHelper
-import com.tq.accendlab.lionandfriends.maker.databinding.DialogSpeechBinding
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.base.BaseDialog
+import com.tqascend.lionandfriends.maker.core.extention.invisible
+import com.tqascend.lionandfriends.maker.core.extention.loadImage
+import com.tqascend.lionandfriends.maker.core.extention.onClick
+import com.tqascend.lionandfriends.maker.core.helper.BitmapHelper
+import com.tqascend.lionandfriends.maker.databinding.DialogSpeechBinding
 import kotlin.toString
 
 class DialogSpeech(val mcontext: Context, val path: String) : BaseDialog<DialogSpeechBinding>(mcontext, maxWidth = true, maxHeight = true) {

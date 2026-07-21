@@ -1,12 +1,12 @@
 // RateHelper.kt (updated)
-package com.tq.accendlab.lionandfriends.maker.core.helper
+package com.tqascend.lionandfriends.maker.core.helper
 
 import android.app.Activity
 import android.content.Intent
 import android.net.Uri
 import androidx.fragment.app.FragmentActivity
-import com.tq.accendlab.lionandfriends.maker.core.dialog.RateDialog
-import com.tq.accendlab.lionandfriends.maker.utils.state.RateState
+import com.tqascend.lionandfriends.maker.core.dialog.RateDialog
+import com.tqascend.lionandfriends.maker.utils.state.RateState
 import com.google.android.play.core.review.ReviewManagerFactory
 
 object RateHelper {

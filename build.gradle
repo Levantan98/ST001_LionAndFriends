@@ -2,7 +2,7 @@
 plugins {
     alias(libs.plugins.android.application) apply false
     alias(libs.plugins.kotlin.android) apply false
-    id ("com.google.gms.google-services") version "4.3.0" apply false
+    id("com.google.gms.google-services") version "4.3.0" apply false
     id("com.google.firebase.crashlytics") version "2.9.9" apply false
     alias(libs.plugins.hilt) apply false
     alias(libs.plugins.kotlin.kapt) apply false
@@ -24,4 +24,3 @@ ext {
                   'org.jsoup:jsoup:1.15.3',
                   'com.squareup.okio:okio:3.2.0']
 }
-

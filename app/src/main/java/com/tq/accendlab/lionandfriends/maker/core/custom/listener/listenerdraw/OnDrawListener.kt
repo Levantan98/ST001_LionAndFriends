@@ -1,7 +1,7 @@
-package com.tq.accendlab.lionandfriends.maker.core.custom.listener.listenerdraw
+package com.tqascend.lionandfriends.maker.core.custom.listener.listenerdraw
 
-import com.tq.accendlab.lionandfriends.maker.core.custom.Draw
-import com.tq.accendlab.lionandfriends.maker.core.custom.DrawableDraw
+import com.tqascend.lionandfriends.maker.core.custom.Draw
+import com.tqascend.lionandfriends.maker.core.custom.DrawableDraw
 
 
 interface OnDrawListener {

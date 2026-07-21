@@ -1,10 +1,10 @@
-package com.tq.accendlab.lionandfriends.maker.data.datalocal.di
+package com.tqascend.lionandfriends.maker.data.datalocal.di
 
 import android.app.Application
 import android.content.Context
 import android.content.SharedPreferences
-import com.tq.accendlab.lionandfriends.maker.core.helper.NetworkMonitor
-import com.tq.accendlab.lionandfriends.maker.core.helper.SharedPreferencesManager
+import com.tqascend.lionandfriends.maker.core.helper.NetworkMonitor
+import com.tqascend.lionandfriends.maker.core.helper.SharedPreferencesManager
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

@@ -1,9 +1,9 @@
-package com.tq.accendlab.lionandfriends.maker.data.datalocal.manager
+package com.tqascend.lionandfriends.maker.data.datalocal.manager
 
 import android.content.Context
 import android.util.Log
-import com.tq.accendlab.lionandfriends.maker.core.extention.withCleanListPath
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.*
+import com.tqascend.lionandfriends.maker.core.extention.withCleanListPath
+import com.tqascend.lionandfriends.maker.data.model.custom.*
 import com.google.gson.Gson
 import com.google.gson.reflect.TypeToken
 import com.tencent.mmkv.MMKV

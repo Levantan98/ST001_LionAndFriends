@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.custom
+package com.tqascend.lionandfriends.maker.core.custom
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -24,14 +24,14 @@ import androidx.core.content.ContextCompat
 import androidx.core.graphics.toColorInt
 import androidx.core.view.MotionEventCompat
 import androidx.core.view.ViewCompat
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.custom.listener.listenerdraw.BitmapDrawIcon
-import com.tq.accendlab.lionandfriends.maker.core.custom.listener.listenerdraw.DeleteEvent
-import com.tq.accendlab.lionandfriends.maker.core.custom.listener.listenerdraw.EditEvent
-import com.tq.accendlab.lionandfriends.maker.core.custom.listener.listenerdraw.FlipEvent
-import com.tq.accendlab.lionandfriends.maker.core.custom.listener.listenerdraw.OnDrawListener
-import com.tq.accendlab.lionandfriends.maker.core.custom.listener.listenerdraw.ZoomEvent
-import com.tq.accendlab.lionandfriends.maker.core.extention.dpToPx
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.custom.listener.listenerdraw.BitmapDrawIcon
+import com.tqascend.lionandfriends.maker.core.custom.listener.listenerdraw.DeleteEvent
+import com.tqascend.lionandfriends.maker.core.custom.listener.listenerdraw.EditEvent
+import com.tqascend.lionandfriends.maker.core.custom.listener.listenerdraw.FlipEvent
+import com.tqascend.lionandfriends.maker.core.custom.listener.listenerdraw.OnDrawListener
+import com.tqascend.lionandfriends.maker.core.custom.listener.listenerdraw.ZoomEvent
+import com.tqascend.lionandfriends.maker.core.extention.dpToPx
 
 import java.util.Collections
 import kotlin.collections.get

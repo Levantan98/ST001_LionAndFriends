@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.data.datalocal.manager
+package com.tqascend.lionandfriends.maker.data.datalocal.manager
 
 import android.content.Context
 import android.graphics.Bitmap

@@ -1,4 +1,4 @@
-package com.tq.accendlab.lionandfriends.maker.core.helper
+package com.tqascend.lionandfriends.maker.core.helper
 
 import android.graphics.Paint
 import android.graphics.Typeface

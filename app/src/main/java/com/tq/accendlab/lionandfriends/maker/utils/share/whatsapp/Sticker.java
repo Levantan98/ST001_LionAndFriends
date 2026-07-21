@@ -6,7 +6,7 @@
  * LICENSE file in the root directory of this source tree.
  */
 
-package com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp;
+package com.tqascend.lionandfriends.maker.utils.share.whatsapp;
 
 import android.net.Uri;
 import android.os.Parcel;

@@ -1,13 +1,12 @@
-package com.tq.accendlab.lionandfriends.maker
+package com.tqascend.lionandfriends.maker
 
-import android.app.Application
+import android.content.pm.ApplicationInfo
 import android.util.Log
 import androidx.core.content.ContextCompat
 import androidx.core.content.res.ResourcesCompat
-import com.leking.ads.util.Admob
 import com.leking.ads.util.AdsApplication
 import com.leking.ads.util.AppOpenManager
-import com.tq.accendlab.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
+import com.tqascend.lionandfriends.maker.core.extention.OuterStrokeShadownTextView
 import com.tencent.mmkv.MMKV
 import dagger.hilt.android.HiltAndroidApp
 
@@ -59,6 +58,6 @@ class MyApplication : AdsApplication() {
     }
 
     override fun buildDebug(): Boolean {
-        return true
+        return (applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0
     }
 }

@@ -1,8 +1,8 @@
-package com.tq.accendlab.lionandfriends.maker.ui.onboarding.splash
+package com.tqascend.lionandfriends.maker.ui.onboarding.splash
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.tq.accendlab.lionandfriends.maker.data.model.custom.CustomModel
+import com.tqascend.lionandfriends.maker.data.model.custom.CustomModel
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay

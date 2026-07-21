@@ -1,10 +1,10 @@
-package com.tq.accendlab.lionandfriends.maker.utils.share.whatsapp
+package com.tqascend.lionandfriends.maker.utils.share.whatsapp
 
 import android.content.Context
 import android.graphics.Bitmap
 import android.net.Uri
 import androidx.core.content.FileProvider
-import com.tq.accendlab.lionandfriends.maker.utils.key.ValueKey
+import com.tqascend.lionandfriends.maker.utils.key.ValueKey
 import java.io.File
 import java.io.FileOutputStream
 import java.io.IOException

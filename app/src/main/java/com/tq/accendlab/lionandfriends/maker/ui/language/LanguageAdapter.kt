@@ -1,16 +1,16 @@
-package com.tq.accendlab.lionandfriends.maker.ui.language
+package com.tqascend.lionandfriends.maker.ui.language
 
 import android.annotation.SuppressLint
 import android.content.Context
-import com.tq.accendlab.lionandfriends.maker.R
-import com.tq.accendlab.lionandfriends.maker.core.base.BaseAdapter
-import com.tq.accendlab.lionandfriends.maker.core.extention.gone
-import com.tq.accendlab.lionandfriends.maker.core.extention.invisible
-import com.tq.accendlab.lionandfriends.maker.core.extention.loadImage
-import com.tq.accendlab.lionandfriends.maker.core.extention.onClick
-import com.tq.accendlab.lionandfriends.maker.core.extention.visible
-import com.tq.accendlab.lionandfriends.maker.data.model.language.LanguageModel
-import com.tq.accendlab.lionandfriends.maker.databinding.ItemLanguageBinding
+import com.tqascend.lionandfriends.maker.R
+import com.tqascend.lionandfriends.maker.core.base.BaseAdapter
+import com.tqascend.lionandfriends.maker.core.extention.gone
+import com.tqascend.lionandfriends.maker.core.extention.invisible
+import com.tqascend.lionandfriends.maker.core.extention.loadImage
+import com.tqascend.lionandfriends.maker.core.extention.onClick
+import com.tqascend.lionandfriends.maker.core.extention.visible
+import com.tqascend.lionandfriends.maker.data.model.language.LanguageModel
+import com.tqascend.lionandfriends.maker.databinding.ItemLanguageBinding
 
 class LanguageAdapter (val context: Context) : BaseAdapter<LanguageModel, ItemLanguageBinding>(
     ItemLanguageBinding::inflate
