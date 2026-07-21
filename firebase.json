@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "site": "lionandfriends-appads-2026",
+    "public": "web-lionandfriends",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
